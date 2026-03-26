@@ -1,0 +1,10 @@
+.container{
+    display:none;
+    
+
+
+}
+.box:hover+.container{
+    display: block;
+    background-color: blue;
+}
